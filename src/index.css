@@ -1,0 +1,28 @@
+body {
+font-family: 'Inter', sans-serif;
+background-color: #f9f9f9;
+color: #000;
+}
+
+
+input::placeholder {
+color: #aaa;
+}
+
+
+.btn {
+border-radius: 8px !important;
+}
+
+
+form input:focus {
+box-shadow: none !important;
+border-color: #4B0082 !important;
+}
+
+
+@media (max-width: 576px) {
+.form-control-lg {
+font-size: 0.9rem;
+}
+}
